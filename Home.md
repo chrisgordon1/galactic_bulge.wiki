@@ -1,7 +1,7 @@
 | File                                | Description                                                                        |
 |-------------------------------------|------------------------------------------------------------------------------------|
 | H2_interpolated_4annuli.fits        | Molecular hydrogen, interpolated                                                   |
-| H2_pohl_4annuli.fits                | Molecular hydrogen, hydrodynamical                                                 |
+| H2_pohl_interp_renorm_pohl_4annul.fits               | Molecular hydrogen, hydrodynamical                                                 |
 | HI_interpolated_4annuli_TS150K.fits | Atomic hydrogen, interpolated, Ts=150K                                             |
 | HI_interpolated_4annuli_TS170K.fits | Atomic hydrogen, interpolated, Ts=170K                                             |
 | HI_pohl_4annuli_TS150K.fits         | Atomic hydrogen, hydrodynamical, Ts=150K                                           |
